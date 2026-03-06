@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium frontend developer portfolio showcasing modern design, cutting-edge technologies, and stunning projects.">
+    <meta name="keywords" content="Frontend Developer, UI/UX Designer, Web Development, Portfolio, React, JavaScript">
+    <meta name="author" content="Your Name">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Frontend Developer Portfolio | Creative Coder">
+    <meta property="og:description" content="Explore my professional portfolio featuring modern web development projects and innovative design solutions.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' font-weight='bold' fill='%2364ffda'>&lt;/&gt;</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <title>Frontend Developer Portfolio | Your Name</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="code-brackets">
+                <span class="bracket">&lt;</span>
+                <span class="loader-text">Loading</span>
+                <span class="bracket">/&gt;</span>
+            </div>
+            <div class="dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home" class="logo-text">
+                    <span class="logo-symbol">&lt;</span>Dev<span class="logo-symbol">/&gt;</span>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Portfolio</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="stars"></div>
+        <div class="particles" id="particles"></div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Your Name</span>
+                </h1>
+                <div class="typewriter-container">
+                    <p class="typewriter">Frontend Developer</p>
+                </div>
+                <p class="hero-description">
+                    Crafting beautiful, responsive web experiences with modern technologies and cutting-edge design patterns. Let's build something amazing together.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link" title="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-container">
+                    <div class="floating-elements">
+                        <div class="floating-icon" style="--delay: 0s">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="floating-icon" style="--delay: 0.5s">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <div class="floating-icon" style="--delay: 1s">
+                            <i class="fab fa-css3"></i>
+                        </div>
+                        <div class="floating-icon" style="--delay: 1.5s">
+                            <i class="fab fa-vue"></i>
+                        </div>
+                    </div>
+                    <svg class="avatar-illustration" viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Head -->
+                        <circle cx="100" cy="80" r="45" fill="#FFB084" class="avatar-part"/>
+                        <!-- Hair -->
+                        <path d="M 55 70 Q 55 25 100 25 Q 145 25 145 70" fill="#2D3142" class="avatar-part"/>
+                        <!-- Eyes -->
+                        <circle cx="85" cy="75" r="6" fill="#3D4A5E" class="avatar-part"/>
+                        <circle cx="115" cy="75" r="6" fill="#3D4A5E" class="avatar-part"/>
+                        <!-- Smile -->
+                        <path d="M 85 95 Q 100 105 115 95" stroke="#3D4A5E" stroke-width="3" fill="none" class="avatar-part"/>
+                        <!-- Neck -->
+                        <rect x="90" y="120" width="20" height="15" fill="#FFB084" class="avatar-part"/>
+                        <!-- Shirt -->
+                        <path d="M 55 135 L 45 200 Q 100 220 155 200 L 145 135 Z" fill="#64FFDA" class="avatar-part"/>
+                        <!-- Arms -->
+                        <ellipse cx="40" cy="155" rx="18" ry="35" fill="#FFB084" class="avatar-part"/>
+                        <ellipse cx="160" cy="155" rx="18" ry="35" fill="#FFB084" class="avatar-part"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator" id="scrollIndicator">
+            <span>Scroll to explore</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            
+            <div class="about-content">
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <img src="https://via.placeholder.com/300x350" alt="Your Name">
+                        <div class="image-frame"></div>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <h3 class="about-subtitle">Creative Developer & Designer</h3>
+                    <p class="about-description">
+                        I'm a passionate frontend developer with 5+ years of experience creating beautiful, functional web applications. 
+                        I specialize in translating complex problems into elegant user interfaces, combining technical expertise with 
+                        creative design principles.
+                    </p>
+                    <p class="about-description">
+                        Beyond coding, I'm an advocate for clean code, accessibility, and user-centered design. 
+                        I thrive in collaborative environments and love mentoring junior developers.
+                    </p>
+
+                    <div class="quick-facts">
+                        <div class="fact-card">
+                            <span class="fact-number" data-target="5">0</span>
+                            <span class="fact-label">Years Experience</span>
+                        </div>
+                        <div class="fact-card">
+                            <span class="fact-number" data-target="50">0</span>
+                            <span class="fact-label">Projects Completed</span>
+                        </div>
+                        <div class="fact-card">
+                            <span class="fact-number" data-target="30">0</span>
+                            <span class="fact-label">Happy Clients</span>
+                        </div>
+                        <div class="fact-card">
+                            <span class="fact-number" data-target="25">0</span>
+                            <span class="fact-label">Technologies</span>
+                        </div>
+                    </div>
+
+                    <div class="personal-details">
+                        <div class="detail-item">
+                            <strong>Name:</strong>
+                            <span>Your Name</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Age:</strong>
+                            <span>28</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Location:</strong>
+                            <span>San Francisco, USA</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Email:</strong>
+                            <span><a href="mailto:hello@example.com">hello@example.com</a></span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Languages:</strong>
+                            <span>English, Spanish</span>
+                        </div>
+                    </div>
+
+                    <div class="about-buttons">
+                        <a href="#" class="btn btn-primary" download>
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend Development</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">CSS3/SCSS</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">JavaScript (ES6+)</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">React.js</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">TypeScript</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Styling -->
+                <div class="skill-category">
+                    <h3 class="category-title">Styling & Design</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Tailwind CSS</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Bootstrap</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Figma</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">UI/UX Design</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Technologies</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">VS Code</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Webpack/Vite</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">REST APIs</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive, high-performance web applications using modern technologies and best practices.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Creating beautiful interfaces that work seamlessly across all devices and screen sizes.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing intuitive user experiences with focus on usability, aesthetics, and accessibility.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Performance Optimization</h3>
+                    <p>Optimizing websites for speed, SEO, and user experience with cutting-edge techniques.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Maintenance & Support</h3>
+                    <p>Providing ongoing maintenance, updates, and technical support for your web projects.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Web Optimization</h3>
+                    <p>Enhancing website functionality and user experience through continuous improvement and innovation.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Latest Projects</h2>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web-apps">Web Apps</button>
+                <button class="filter-btn" data-filter="landing-pages">Landing Pages</button>
+                <button class="filter-btn" data-filter="ui-ux">UI/UX Design</button>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="web-apps">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x300?text=E-Commerce+App" alt="E-Commerce Platform">
+                        <div class="project-overlay">
+                            <button class="overlay-btn" onclick="openProjectModal(event)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack e-commerce solution with payment integration and admin dashboard.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="landing-pages">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x300?text=SaaS+Landing" alt="SaaS Landing Page">
+                        <div class="project-overlay">
+                            <button class="overlay-btn" onclick="openProjectModal(event)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>SaaS Landing Page</h3>
+                        <p>High-converting landing page with interactive elements and smooth animations.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="web-apps">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x300?text=Task+Manager" alt="Task Management App">
+                        <div class="project-overlay">
+                            <button class="overlay-btn" onclick="openProjectModal(event)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Task Manager App</h3>
+                        <p>Collaborative task management application with real-time updates and team features.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Tailwind</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="ui-ux">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x300?text=Mobile+App+Design" alt="Mobile App Design">
+                        <div class="project-overlay">
+                            <button class="overlay-btn" onclick="openProjectModal(event)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Mobile App Design</h3>
+                        <p>Comprehensive mobile app UI/UX design with prototyping and user testing.</p>
+                        <div class="project-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">UI Design</span>
+                            <span class="tag">UX Research</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="landing-pages">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x300?text=Portfolio+Site" alt="Creative Portfolio">
+                        <div class="project-overlay">
+                            <button class="overlay-btn" onclick="openProjectModal(event)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Creative Portfolio</h3>
+                        <p>Artistic portfolio website with showcase of design work and case studies.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">GSAP</span>
+                            <span class="tag">Canvas</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="web-apps">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x300?text=Weather+Dashboard" alt="Weather Dashboard">
+                        <div class="project-overlay">
+                            <button class="overlay-btn" onclick="openProjectModal(event)">View Details</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Weather Dashboard</h3>
+                        <p>Real-time weather application with detailed forecasts and interactive maps.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">API</span>
+                            <span class="tag">Charts</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT MODAL -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            <div class="modal-body">
+                <img src="https://via.placeholder.com/600x400" alt="Project" id="modalImage">
+                <div class="modal-details">
+                    <h2 id="modalTitle">Project Title</h2>
+                    <p id="modalDescription">Project description goes here.</p>
+                    <div class="modal-tags" id="modalTags"></div>
+                    <div class="modal-buttons">
+                        <a href="#" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                        <a href="#" class="btn btn-secondary" target="_blank">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXPERIENCE & EDUCATION SECTION -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience & Education</h2>
+            
+            <div class="timeline">
+                <!-- Work Experience -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Senior Frontend Developer</h3>
+                        <p class="timeline-company">Tech Innovations Inc.</p>
+                        <p class="timeline-date">2022 - Present</p>
+                        <p>Leading frontend development initiatives, mentoring junior developers, and architecting scalable React applications.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Frontend Developer</h3>
+                        <p class="timeline-company">Digital Creative Studio</p>
+                        <p class="timeline-date">2020 - 2022</p>
+                        <p>Developed responsive websites and web applications for diverse clients using modern frameworks and tools.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Junior Web Developer</h3>
+                        <p class="timeline-company">WebFlow Solutions</p>
+                        <p class="timeline-date">2019 - 2020</p>
+                        <p>Built and maintained client websites, collaborating with designers and backend developers.</p>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Bachelor of Science in Computer Science</h3>
+                        <p class="timeline-company">Tech University</p>
+                        <p class="timeline-date">2018</p>
+                        <p>Focused on web development, algorithms, and software engineering principles.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Full Stack Web Development Bootcamp</h3>
+                        <p class="timeline-company">Code Academy</p>
+                        <p class="timeline-date">2018</p>
+                        <p>Intensive 12-week program covering modern web development stack and industry best practices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            
+            <div class="testimonials-wrapper">
+                <div class="testimonials-container">
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://via.placeholder.com/50" alt="Client" class="client-avatar">
+                            <div class="client-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>CEO, TechStart Co.</p>
+                            </div>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Amazing work! The developer transformed our vision into reality with stunning design and flawless functionality. Highly recommended!"</p>
+                        <i class="fas fa-quote-left quote-icon"></i>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://via.placeholder.com/50" alt="Client" class="client-avatar">
+                            <div class="client-info">
+                                <h4>Michael Chen</h4>
+                                <p>Product Manager, Innovation Labs</p>
+                            </div>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Professional, responsive, and incredibly talented. Delivered the project on time and exceeded all expectations. A true pleasure to work with."</p>
+                        <i class="fas fa-quote-left quote-icon"></i>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://via.placeholder.com/50" alt="Client" class="client-avatar">
+                            <div class="client-info">
+                                <h4>Emma Wilson</h4>
+                                <p>Founder, Creative Agency</p>
+                            </div>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Exceptional attention to detail and creative problem-solving. The website not only looks beautiful but also performs exceptionally well."</p>
+                        <i class="fas fa-quote-left quote-icon"></i>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://via.placeholder.com/50" alt="Client" class="client-avatar">
+                            <div class="client-info">
+                                <h4>David Martinez</h4>
+                                <p>COO, Digital Solutions</p>
+                            </div>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"A true professional. Great communication throughout the project and seamless collaboration. Our website is now a key business asset."</p>
+                        <i class="fas fa-quote-left quote-icon"></i>
+                    </div>
+                </div>
+
+                <div class="testimonials-nav">
+                    <button class="testimonial-btn prev" id="prevTestimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="testimonial-btn next" id="nextTestimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <div class="testimonial-dots" id="testimonialDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="section-subtitle">Have a project in mind? Let's discuss it!</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+                        <p class="response-time">I'll respond within 24 hours</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                        <p class="response-time">Available Mon-Fri, 9am-6pm</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>San Francisco, CA, USA</p>
+                        <p class="response-time">Open to remote projects worldwide</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+
+            <!-- Embedded Map -->
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0866147750307!2d-122.41941492346094!3d37.77492917103066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4375%3A0xb10ed6d9b5050b69!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Me</h4>
+                    <div class="footer-social">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+                    <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+                <p>Made with <span class="heart-emoji">❤️</span> by Your Name</p>
+                <a href="#home" class="back-to-top" id="backToTop">
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.me/1234567890?text=Hi%20Your%20Name%21%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="whatsapp-button" id="whatsappButton" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with me on WhatsApp</span>
+    </a>
+
+    <!-- AI CHATBOT ASSISTANT -->
+    <div class="chatbot-container">
+        <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open Chat Assistant">
+            <i class="fas fa-comments"></i>
+            <span class="notification-badge"></span>
+        </button>
+
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h3>🤖 AI Assistant</h3>
+                <button class="chatbot-close" id="chatbotClose">&times;</button>
+            </div>
+
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>👋 Hi! I'm Your Name's AI Assistant. Ask me anything about skills, projects, or how to get in touch!</p>
+                    </div>
+                    <span class="message-time">just now</span>
+                </div>
+            </div>
+
+            <div class="chatbot-suggestions" id="chatbotSuggestions">
+                <button class="suggestion-btn" onclick="sendChatMessage('Tell me about yourself')">About You</button>
+                <button class="suggestion-btn" onclick="sendChatMessage('What are your skills?')">Skills</button>
+                <button class="suggestion-btn" onclick="sendChatMessage('Show me your projects')">Projects</button>
+                <button class="suggestion-btn" onclick="sendChatMessage('How to contact?')">Contact</button>
+            </div>
+
+            <div class="chatbot-input-area">
+                <input type="text" id="chatbotInput" placeholder="Type your message..." />
+                <button id="chatbotSend" onclick="sendChatMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
